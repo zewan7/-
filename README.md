@@ -1,3 +1,5 @@
+
+
 # 印章去除工具 (Stamp Remover)
 
 一个印章去除工具，用于处理包含印章的图片和PDF文档。通过智能图像处理技术，自动识别并去除印章区域，实现文档的清洁化处理。
@@ -23,13 +25,13 @@ pip install -r requirements.txt
 ### 运行程序
 
 ```bash
-python -m stamp_remover.main
+python run.py
 ```
 
-或者直接运行：
+或：
 
 ```bash
-python stamp_remover/main.py
+python -m stamp_remover.main
 ```
 
 ## 📦 项目结构
@@ -90,7 +92,7 @@ cd stamp-remover
 python -m venv venv
 source venv/bin/activate  # Linux/macOS
 # 或
-venv\Scripts\activate     # Windows
+venv\Scripts/activate     # Windows
 ```
 
 ### 安装开发依赖
@@ -283,8 +285,6 @@ thread = PdfProcessingThread(
 - [PyMuPDF](https://pymupdf.readthedocs.io/) - PDF处理库
 - [NumPy](https://numpy.org/) - 数值计算库
 
-
-
 ## 📈 更新日志
 
 ### v1.1.0 (性能极限优化版)
@@ -302,4 +302,3 @@ thread = PdfProcessingThread(
 ---
 
 如果这个项目对你有帮助，请给它一个 ⭐️ 星标！
-
